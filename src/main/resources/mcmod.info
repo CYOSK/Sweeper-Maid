@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "A lightweight mod that collects dropped items. Unofficial Minecraft 1.7.10 / GTNH port of Sweeper Maid by Liu Dongyu (Hexagram).",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/CYOSK/Sweeper-Maid",
+		"updateUrl": "",
+		"authorList": ["Liu Dongyu"],
+		"credits": "Original mod by Liu Dongyu (Hexagram) - https://github.com/Viola-Siemens/Sweeper-Maid; Minecraft 1.7.10 / GTNH port by CYOSK",
+		"logoFile": "logo.png",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
